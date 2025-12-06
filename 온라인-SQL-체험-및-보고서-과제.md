@@ -1,7 +1,7 @@
-## 실습 환경
+##◽️ 실습 환경
 <img width="1904" height="870" alt="스크린샷 2025-12-06 오후 9 43 39" src="https://github.com/user-attachments/assets/23439243-5380-4b87-8740-309c683d7342" />
 
-## SQL 실행 결과 
+## ◽️SQL 실행 결과 
 ### A1
 <img width="1909" height="1053" alt="스크린샷 2025-12-06 오후 8 41 18" src="https://github.com/user-attachments/assets/572d2906-bc62-4725-a762-bd3e9cbbce9f" />
 
@@ -21,7 +21,7 @@
 ### B4
 <img width="1186" height="181" alt="스크린샷 2025-12-06 오후 11 04 15" src="https://github.com/user-attachments/assets/480d4685-13e9-490b-9b8f-06fa9a7d6ea9" />
 
-## 개념 정리
+##◽️ 개념 정리
 
 ### 관계 스키마 vs 속성
   ▫️ 관계 스키마 :  특정 테이블의 구조를 정의하는 역할을 한다. 테이블의 이름과 그 테이블에 포함될 모든 속성의 이름 및 데이터 타입 등, 테이블이 가져야 할 형식과 틀을 명시한다.
