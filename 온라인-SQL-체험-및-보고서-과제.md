@@ -1,4 +1,4 @@
-##◽️ 실습 환경
+## ◽️ 실습 환경
 <img width="1904" height="870" alt="스크린샷 2025-12-06 오후 9 43 39" src="https://github.com/user-attachments/assets/23439243-5380-4b87-8740-309c683d7342" />
 
 ## ◽️SQL 실행 결과 
